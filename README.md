@@ -1,0 +1,32 @@
+# Learning harness for Claude (no hosting, no API key)
+
+Runs entirely inside Claude Code: on a schedule in Claude Code on the web, or by typing `/learn` in any Claude Code session.
+It uses your Claude subscription (it counts against your usage limits), not API billing, and needs no server.
+
+```
+next training task -> solver subagent answers -> judge subagent grades
+  -> write lessons / skills -> eval set (solvers + judge) -> keep if score >= baseline, else git revert
+```
+
+| Part | File | Role |
+|---|---|---|
+| Memory | `memory/lessons.md` | Curated lessons, at most 25 |
+| Skills | `learned/skills/<name>/SKILL.md` | Learned procedures |
+| Loop | `.claude/skills/learn/` | The `/learn` step and the eval procedure |
+| Solver | `.claude/agents/solver.md` | Answers tasks; tools limited to Read and Glob, so it can't change memory |
+| Judge | `.claude/agents/judge.md` | Grades against rubrics; Read only |
+| Bookkeeping | `scripts/lh.py` | Regex checks, scores, baseline, history; no network |
+| Data | `data/train.jsonl`, `data/evals.jsonl` | Tasks with `rubric`, `regex` and/or `expected` |
+
+Learned state is committed to the `learned-state` branch, one commit per step, with every decision logged in
+`state/history.jsonl`. `main` changes only when you merge it.
+
+## Security
+
+- No API key or other secret anywhere: the scheduled sessions run on your Claude account.
+- The repository is private; sessions run in Anthropic's isolated cloud containers, one per run.
+- The solver and judge cannot write files (their tools are limited), so scoring cannot change memory.
+- Lessons must not contain secrets or personal data (rule in `/learn`).
+- Every change is a reviewable git commit on its own branch.
+
+`api-version/` is the earlier stand-alone Python version for the Claude API (you host it and pay per token).
