@@ -16,10 +16,22 @@ next training task -> solver subagent answers -> judge subagent grades
 | Solver | `.claude/agents/solver.md` | Answers tasks; tools limited to Read and Glob, so it can't change memory |
 | Judge | `.claude/agents/judge.md` | Grades against rubrics; Read only |
 | Bookkeeping | `scripts/lh.py` | Regex checks, scores, baseline, history; no network |
+| Course | `course/*.md` | Lecture notes the solver answers from |
 | Data | `data/train.jsonl`, `data/evals.jsonl` | Tasks with `rubric`, `regex` and/or `expected` |
 
 Learned state is committed to the `learned-state` branch, one commit per step, with every decision logged in
 `state/history.jsonl`. `main` changes only when you merge it.
+
+## Course: Denkmalpflege (Prof. Pfeil, BLfD)
+
+- `course/01-inventarisation.md` (06.11.2026) and `course/02-rekonstruktion.md` (20.11.2026): notes from the slides.
+- `data/train.jsonl`: 12 practice questions; `data/evals.jsonl`: 8 held-out questions, including transfer
+  cases not answered on any slide. Rubrics follow the lecturer's positions and his answer format
+  („Denkmalfachliche Einschätzung“ / „Fazit“, Art. 1 Abs. 1 BayDSchG named, at most 250 words).
+- The questions double as exam practice: answer them yourself, then compare with the rubric.
+- New lecture: add `course/03-....md`, then add questions to both files (keep the eval questions held out).
+
+The earlier commit-message demo is in `examples/commit-style/`.
 
 ## Security
 
