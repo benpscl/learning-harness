@@ -86,18 +86,37 @@
 ## Backup questions
 
 ### Q2 Politeness theory
-**Key:** **Brown & Levinson**: **positive face** (wants to be liked) and **negative face** (wants to be left free). A **face-threatening act** (FTA) is softened with **positive politeness** (closeness) or **negative politeness** (apology, hedging); the other strategies are **bald on record** and **off record**. **House 1996:** German speakers tend to be more direct than English speakers. **Hall:** low context vs. high context. **Locution vs. illocution:** what is said vs. what is meant.
-💡 A Kiwi or Brit said **"we should catch up sometime"** and it never happened.
-💡 **Feedback shock:** a blunt German professor vs. a soft "that's quite interesting" from an English speaker.
-💡 An English **email you wrote** that sounded too direct ("I want…" instead of "I was wondering if…").
-💡 Your girlfriend's or her family's directness compared with yours. Who softens more?
+**Key:** **Brown & Levinson (1978)**: **positive face** (wants to be liked) and **negative face** (wants to be left free). A **face-threatening act** (FTA: request, criticism, refusal) is handled by **bald on record**, **positive politeness** (closeness), **negative politeness** (apology, hedging, distance) or **off record** (a hint). **House (1996):** German speakers tend to be direct and content-focused; English speakers tend to be indirect, listener-focused and to use routines. **Hall:** low context vs. high context. **Locution vs. illocution:** what is said vs. what is meant. **Grice:** maxims, deliberately flouted.
+**Killer sentence:** *"Directness is not rudeness: it is a different politeness system, and the judgement 'rude' lies in the listener's expectations."*
+
+| Theory point | Your background | Ask yourself |
+|---|---|---|
+| **You as the "rude German"** (House) | Lausanne / Switzerland | Swiss people often find Germans too direct: *"Ich krieg ein Bier"* vs. Swiss *"Ich hätte gern…"*. In French Switzerland, skipping **"Bonjour Madame"** before a request is an FTA. Did a waiter or shop assistant go cold on you? |
+| **Locution vs. illocution** | New Zealand | Kiwi **"yeah nah"** means no. **"Not bad"** means good. **"She'll be right"** means don't worry, which may also mean nobody will fix it. Did you take something literally and get it wrong? |
+| **Negative politeness in grammar** | Girlfriend's family | Polish addresses people formally in the third person: ***"Czy Pan chce kawy?"*** ("Would the gentleman like coffee?"). Did her parents call you *Pan*? How did you address them? Was it awkward? |
+| **Positive politeness: insistence** | Polish hospitality | Hosts insist: *"Jedz, jedz!"* ("Eat, eat!"), and your plate is refilled the moment it's empty. Refusing once isn't enough. For them insisting is warmth; for a German it can feel like pressure on negative face. |
+| **du vs. Sie** (negative politeness) | TUM, jobs, her family | Did a professor or boss offer you *du*? Did you ever not know which to use, and avoid addressing the person at all? English has no such switch: there, politeness has to come from phrases. |
+| **Southern German understatement** | Bavaria | ***"Ned gschimpft is globt gnua"*** ("not scolded is praised enough"). *"Passt scho"* can be high praise. Was this a puzzle for your girlfriend or international friends? Germans can be indirect too, just about praise rather than criticism. |
+| **Feedback culture** | TUM / exchange | A German professor: "That doesn't work." A New Zealand lecturer: "Interesting, maybe you could consider…". Like the architecture-professor incident: did you misread one of them? |
+| **Writing in English** | Emails | *"I want an extension"* vs. *"I was wondering whether it might be possible to…"*: modal verbs, the continuous form, "just". Did you ever get a cool reply to an email that was too direct? |
+
+**Best page:** Swiss or New Zealand directness clash (you as the "rude German") plus the Polish family (formal *Pan* alongside warm insistence). That shows both positive and negative politeness, and that German politeness is just another system.
 
 ### Q10 Non-support (IMT)
-**Key:** The opposite of freezing: someone's cultural identity is **ignored completely** ("we're all the same", "you're in Germany now"). It links to DMIS **minimisation**. Example: Anas's chemistry degree goes unseen.
-💡 A **group dinner** at uni planned without thinking of Ramadan, halal or vegetarian classmates.
-💡 Your girlfriend's **Polish traditions** (Wigilia, the extra plate, name days) ignored or brushed off by German friends.
-💡 An international classmate's **qualifications** not counted, or "just do it the German way".
-💡 In New Zealand, nobody was interested in your background at all. Was that freeing or invisible?
+**Key:** **Cupach & Imahori**: in the **trial phase**, two dangers. **Non-support** = someone's cultural identity is **ignored or not acknowledged**: "we're all the same", "you're in Germany now", "just do it our way". It links to DMIS **minimisation** and to Barna's **assumption of similarities**. Course case: Anas's identity as a chemistry master's student goes unseen.
+**Killer sentence:** *"Identity freezing sees only someone's culture; non-support doesn't see it at all. Both fail the same balance."*
+
+| Theory point | Your background | Ask yourself |
+|---|---|---|
+| **Left out of the conversation** (and CAT noble self) | Girlfriend with German friends | At a dinner or party, everyone switches to fast German or dialect and nobody includes her. Did that happen? How did she feel, and what did you do? |
+| **Assumption of similarities** (Barna) | New Zealand | **"Bring a plate"** means bring food to share. Newcomers famously turn up with an empty plate. Did a Kiwi assume you'd know a custom, so that nobody explained it? |
+| **Traditions brushed aside** | Girlfriend | Polish Christmas Eve (*Wigilia*: the first star, the empty seat for a stranger, sharing the wafer) vs. German Christmas. Did anyone say "That's basically the same as ours"? Is her name day ignored? |
+| **"Europe = all the same"** | NZ / you | Were you lumped together with Austrians or the Dutch? Did nobody care where in Germany you're from? Was that relaxing, or did you feel invisible? |
+| **Qualifications not seen** (Anas) | TUM, her studies | Did her Polish degree, grades or work experience count for less in Germany? Did an international classmate's knowledge get ignored in a group project? |
+| **"Do it the German way"** | TUM group work | A meeting set during Ramadan iftar or a non-Christian holiday. "Here we're all equal, culture doesn't matter." Well meant, but it's minimisation. |
+| **Both dangers, one person** | Girlfriend | **Frozen** by Polish jokes on one evening, her traditions **ignored** on another? That's the perfect combined answer for Q9 and Q10: two sides of the same balance. |
+
+**Best page:** your girlfriend in German company: the language switch, Wigilia brushed off, and being made "basically German". Contrast it with New Zealand, where *you* were the one whose background nobody saw.
 
 ### Q12 Critical incident: no personal story needed
 For each side: **what happened**, then **why** (2–3 concepts: high/low context, monochronic/polychronic time, face, CAT, Barna's *evaluating too quickly*), then **how to resolve or prevent it**. Answer keys are in `incidents.md`.
