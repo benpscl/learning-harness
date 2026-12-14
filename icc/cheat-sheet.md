@@ -9,25 +9,32 @@
 
 ## ⭐ Q1 English as a lingua franca
 
-**Key:** A common language for speakers with different first languages (*lisan al-farang*). Why English? Power (Phillipson: **linguistic imperialism**). Whose English? **Kachru**: inner / outer / expanding circle. What English? **Widdowson's paradox**: local varieties make English less global. **Intelligibility > native norms.**
+**Key:** A common language for speakers with different first languages (*lisan al-farang*). **Why English?** Power (Phillipson: **linguistic imperialism**). **Whose English?** **Kachru**: inner / outer / expanding circle. **What English?** **Widdowson's paradox**: local varieties make English less global. **Intelligibility > native norms.** **Costs:** "basal" talk, lost nuance and humour, language death.
 **Killer sentence:** *"You don't need to be intelligible to everyone, just those with whom you want to communicate."*
 
-✅ **English with my Polish girlfriend**: neither of us is a native speaker, so it's pure expanding-circle ELF and our own shared variety. → Still add **one concrete moment.**
-✅ **Denglish:** *Handy*, *chillen*, *shoppen*, tech words.
-✅ **New Zealand exchange:** the Kiwi "e". Even the inner circle isn't one English.
-✅ **My view:** English is a tool, but my humour doesn't survive it; I mix British and American English.
+✅ **English with my Polish girlfriend**: expanding circle + expanding circle = pure ELF.
+✅ **Denglish:** *Handy*, *chillen*, *shoppen*, tech words. ✅ **New Zealand:** the Kiwi "e". ✅ **My view:** a tool, but humour gets lost; I mix British and American English.
 
-💡 For the girlfriend story, did any of these happen?
-- A **German or Polish word slipped in** because English had none: *gemütlich*, *Feierabend*, *Schadenfreude*, *na ja*, *kurde*. Do you have "our words" that only the two of you use?
-- A **false friend**: *"I become a coffee"*, *eventually* for *eventuell*, *sensible* for *sensibel*, *"I'll call you"* when you meant *kalt*?
-- **Arguing in English**: is it harder to be precise, or easier to stay calm because it's nobody's language?
-- Meeting **her family**: who translates, and what gets lost?
+### 💡 Stronger angles, one per theory point (use only what really happened)
 
-💡 More Denglish (pseudo-anglicisms): *Beamer* (projector; in English it's a BMW), *Public Viewing* (in English: looking at a dead body), *Oldtimer*, *Home Office* (in the UK, a government ministry), *Showmaster*. Was a native speaker ever confused by one?
-💡 Did the **native speaker** at TUM or in New Zealand turn out to be the hardest to understand in an international group (too fast, too idiomatic)? → intelligibility; ELF speakers often understand each other better.
-💡 **Lausanne:** did you ever hear Swiss people from different language regions use **English** with each other instead of German or French?
+| Theory point | Your background | Ask yourself |
+|---|---|---|
+| **ELF as neutral ground** (power) | Girlfriend | In English, neither of you has a home advantage. If you switch to German, who is suddenly stronger, more precise, funnier? Does she then go quiet, or do you when you're in Poland? |
+| **Why English? Power shifts** (Phillipson) | Her family in Poland | Did her parents or grandparents learn **Russian** at school (compulsory until 1989)? Do young Poles speak English, so that she has to translate between generations? That's the lingua franca changing with political power. |
+| **Language death, imperialism** | New Zealand | Did you notice **Māori** words like *kia ora* and *whānau*, bilingual signs, the revival of te reo? English was the coloniser's language, and Māori is now being protected against it. |
+| **Whose English? The inner circle isn't one English** | New Zealand | Kiwi slang (*sweet as*, *heaps*, *chur*, *jandals*), plus the "e" in your name. Were Kiwis **harder to understand** than the other international students? |
+| **ELF beats national languages** | Lausanne | Switzerland has 4 national languages, yet Swiss Germans and Romands often meet in **English**. Which language did *you* use there: French, German or English? Did you pick English because it was "safest"? |
+| **Costs: domain loss** | TUM | Have you sat in a lecture where a **German professor taught German students in English**? Is German losing its place as an academic language ("good for business, bad for literature")? |
+| **Costs: humour and nuance** | Girlfriend, friends | Find **one joke or pun** that died in English, or a word you couldn't translate (*Feierabend*, *gemütlich*, *Schadenfreude*, *na ja*). Do the two of you have words only you use (your own mini-variety)? |
+| **English as status and modernity** (Phillipson's ideology) | Denglish, ads | Why do German companies say *Meeting*, *Deadline*, *Call*? A famous case: the Douglas slogan *"Come in and find out"* was read by many Germans as "come in and find the way out", and it was dropped in 2004. |
 
----
+### Best one-page combination
+
+1. **Theory:** definition, Kachru, Phillipson in 4–5 lines.
+2. **Main scene:** English with your girlfriend. ELF as neutral ground plus one concrete moment (a joke, a missing word, or a switch to German).
+3. **Contrast:** New Zealand. Even native English isn't one English; Māori shows the imperialism side.
+4. **Analysis:** intelligibility beats native norms; the hybrid variety you share; the costs to humour and nuance.
+5. **Reflection, your view:** a tool for a "diverse and chaotic world", but one that flattens nuance and identity.
 
 ## ⭐ Q4 Accommodation (CAT, Giles 1971)
 
